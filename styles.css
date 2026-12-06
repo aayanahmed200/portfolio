@@ -10157,3 +10157,100 @@ html[data-site-theme="light"] body.home-page .featured-section .featured-grid > 
     padding:22px !important;
   }
 }
+
+/* ---------- 2026-12: ACLLCF card, and a header that hugs its links ---------- */
+
+/* ACLLCF takes the festival gold so its hover cannot be mistaken for the
+   rust accent every other card shares. Scoped by id so it wins over the
+   themed card rules further up the file. */
+#acllcf .project-tag-chip {
+  color: #8a6116 !important;
+  border-color: rgba(192, 138, 46, .38) !important;
+  background: rgba(192, 138, 46, .09) !important;
+}
+
+.project-card#acllcf {
+  transition: background .25s ease, box-shadow .25s ease, transform .25s ease !important;
+}
+
+.project-card#acllcf:hover {
+  background: #fbf4e6 !important;
+  box-shadow: 0 16px 40px rgba(120, 88, 26, .14) !important;
+}
+
+#acllcf h3 {
+  transition: color .2s ease !important;
+}
+
+.project-card#acllcf:hover h3 {
+  color: #b07d26 !important;
+}
+
+#acllcf .project-foot-source:hover,
+#acllcf .project-foot a:hover {
+  background: #c08a2e !important;
+  border-color: #c08a2e !important;
+  color: #1b1508 !important;
+}
+
+/* The case-study row on /projects: gold rule and title on hover. */
+article#acllcf {
+  transition: border-color .2s ease !important;
+}
+
+article#acllcf:hover {
+  border-bottom-color: rgba(192, 138, 46, .55) !important;
+}
+
+article#acllcf:hover h2 {
+  color: #b07d26 !important;
+}
+
+article#acllcf h2 {
+  transition: color .2s ease !important;
+}
+
+article#acllcf .project-actions .button-primary:hover {
+  border-color: #c08a2e !important;
+  background: rgba(192, 138, 46, .18) !important;
+}
+
+/* The pill was sized by its gaps rather than its words: 394px of header for
+   roughly 200px of menu text. It now hugs the links at every width. */
+.site-header {
+  left: 50% !important;
+  right: auto !important;
+  width: fit-content !important;
+  max-width: calc(100vw - 24px) !important;
+  transform: translateX(-50%) !important;
+}
+
+.site-header .site-nav,
+.site-nav,
+html[data-site-theme] body .site-header .site-nav,
+html[data-site-theme] body .site-nav {
+  width: max-content !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  gap: 4px !important;
+  padding: 5px !important;
+}
+
+.nav-link {
+  padding: 8px 12px !important;
+}
+
+@media (max-width: 760px) {
+  .site-header .site-nav,
+  .site-nav,
+  html[data-site-theme] body .site-header .site-nav,
+  html[data-site-theme] body .site-nav {
+    gap: 3px !important;
+    padding: 4px !important;
+  }
+
+  .nav-link {
+    padding: 7px 9px !important;
+    font-size: 11px !important;
+  }
+}
