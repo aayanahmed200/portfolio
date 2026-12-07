@@ -10205,20 +10205,20 @@ html[data-site-theme] body .site-nav {
 
 /* The card rests on the same paper as its siblings and only picks up a colour
    under the pointer, exactly like the others (#FBE1D7 peach, #DCEAF8 blue,
-   #F6EBC9 yellow, #DDEBE4 green, #E8E2F4 purple). ACLLCF's is a soft orchid. */
+   #F6EBC9 yellow, #DDEBE4 green, #E8E2F4 purple). ACLLCF's is a warm rose, kept clear of the lavender. */
 html[data-site-theme="light"] body.home-page .project-grid > .project-card-small.project-acllcf:is(:hover,:focus-within) {
-  background:#F0DCEB !important;
-  background-color:#F0DCEB !important;
+  background:#F7D4DE !important;
+  background-color:#F7D4DE !important;
   background-image:none !important;
   color:#171815 !important;
   border-color:rgba(23,24,21,.16) !important;
 }
 
 /* The projects page entry behaves like the homepage card: paper at rest, its
-   orchid surface only while the pointer or focus is on it. */
+   rose surface only while the pointer or focus is on it. */
 html[data-site-theme="light"] body[data-page="work"] .project-detail.project-acllcf:is(:hover,:focus-within) {
-  background:#F0DCEB !important;
-  background-color:#F0DCEB !important;
+  background:#F7D4DE !important;
+  background-color:#F7D4DE !important;
   background-image:none !important;
   border-color:rgba(23,24,21,.24) !important;
 }
