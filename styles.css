@@ -10199,3 +10199,27 @@ html[data-site-theme] body .site-nav {
     font-size: 11px !important;
   }
 }
+
+/* ---------- 2026-12: the ACLLCF card gets its own light pink surface ---------- */
+
+/* ACLLCF is the only card without a colour of its own. The pink belongs to the
+   same pastel family as the other tinted cards (#FBE1D7 peach, #DCEAF8 blue,
+   #F6EBC9 yellow, #DDEBE4 green, #E8E2F4 purple): soft rose at rest, a touch
+   deeper under the pointer, with the shared ink and unchanged hover motion. */
+html[data-site-theme="light"] body.home-page .project-grid > .project-card-small.project-acllcf,
+html[data-site-theme="light"] body.home-page .project-grid > .project-card-small.project-acllcf:is(:hover,:focus-within) {
+  background:#FAE3E8 !important;
+  background-color:#FAE3E8 !important;
+  background-image:none !important;
+  color:#171815 !important;
+  border-color:rgba(23,24,21,.16) !important;
+}
+
+html[data-site-theme="light"] body.home-page .project-grid > .project-card-small.project-acllcf:is(:hover,:focus-within) {
+  background:#F5D2DA !important;
+  background-color:#F5D2DA !important;
+}
+
+html[data-site-theme="light"] body.home-page .project-grid > .project-card-small.project-acllcf h3 {
+  color:#171815 !important;
+}
