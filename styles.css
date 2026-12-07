@@ -10213,3 +10213,12 @@ html[data-site-theme="light"] body.home-page .project-grid > .project-card-small
   color:#171815 !important;
   border-color:rgba(23,24,21,.16) !important;
 }
+
+/* The projects page entry behaves like the homepage card: paper at rest, its
+   orchid surface only while the pointer or focus is on it. */
+html[data-site-theme="light"] body[data-page="work"] .project-detail.project-acllcf:is(:hover,:focus-within) {
+  background:#F0DCEB !important;
+  background-color:#F0DCEB !important;
+  background-image:none !important;
+  border-color:rgba(23,24,21,.24) !important;
+}
